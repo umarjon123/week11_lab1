@@ -25,7 +25,6 @@ int main() {
             }
         }
         if (!isSymmetric) break;
-
     }
 
     if (isSymmetric)

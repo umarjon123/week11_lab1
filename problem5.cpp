@@ -3,7 +3,6 @@ using namespace std;
 
 int main() {
     int n;
-
     int matrix[100][100];
     cout << "Enter the size of the square matrix: ";
     cin >> n;

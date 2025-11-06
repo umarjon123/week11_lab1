@@ -8,7 +8,7 @@ int columnIndex)
 {
     double sum=0;
     for (int i=0; i<rowSize;i++) {
-        sum+=m[i][columnIndex];
+        sum+=m[i][columnIndex]
     }
     return  sum;
 }

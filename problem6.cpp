@@ -5,7 +5,6 @@ int main() {
     int n, m;
     double matrix[100][100];
 
-
     cout << "Enter number of rows and columns: ";
     cin >> n >> m;
 

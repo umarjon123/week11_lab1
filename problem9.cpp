@@ -23,7 +23,6 @@ int main() {
 
     sort(numbers.begin(), numbers.end());
 
-
     cout << "\nSorted positive numbers:\n";
     for (int x : numbers) {
         cout << x << " ";
