@@ -2,6 +2,7 @@
 using namespace std;
 
 const int SIZE=4;
+
 double  sumColumn(const double m[][SIZE], int rowSize,
 int columnIndex)
 {

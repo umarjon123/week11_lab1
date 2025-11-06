@@ -12,6 +12,7 @@ int findMax(const int arr[][100], int n, int m) {
     return max;
 }
 
+
 int main() {
     int n, m;
     int arr[100][100];

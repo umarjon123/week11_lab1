@@ -4,6 +4,7 @@ using namespace std;
 const int N = 4;
 
 
+
 void multiplyMatrix(const double a[][N],
                     const double b[][N],
                     double c[][N]) {

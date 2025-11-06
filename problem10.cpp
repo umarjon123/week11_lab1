@@ -20,6 +20,7 @@ int main() {
         if (nums[i] < nums[i - 1] && nums[i] < nums[i + 1]) {
             result.push_back(nums[i]);
         }
+
     }
 
     cout << "\nElements smaller than both neighbors:\n";
